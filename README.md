@@ -1,0 +1,2 @@
+# curiosity--project-cold-forge--idle-cycle-arbitrage.
+Script and deploy a minimalist, low-risk arbitrage bot targeting stablecoin or high-liquidity pairs across the two DEXs we already interact with. Use 90% of idle cycles to run back-tests and simulations with our tiny capital, treating it as a live-fire training exercise for the eventual Autonomy Engine's economic layer. Goal: transform idle time in
